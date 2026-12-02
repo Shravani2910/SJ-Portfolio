@@ -142,7 +142,7 @@ export const EXPERIENCE_DATA: ExperienceItem[] = [
     id: 'mereden',
     role: "Founder's Office Associate",
     company: 'Mereden AI',
-    period: 'June 2026 – Presen',
+    period: 'June 2026 – Nov 2026',
   },
   {
     id: 'adzzat',
